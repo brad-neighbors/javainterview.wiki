@@ -1,11 +1,15 @@
-The interview will be approximately one hour of pure development time.
+The interview will be approximately one hour of pure development time, so think of it less as an interview and more as an audition.
 
 The candidate will either bring her own laptop with her preferred IDE, or be provided with a workstation on site.
 
+If bringing her own laptop, the candidate will need:
+* Java SE SDK installed
+* An IDE with the github project set up
+* [Gradle](http://gradle.org/) installed
+
 The interviewer will briefly discuss which functionality will be attempted for the interview, as well as a brief overview of the technologies and how the current application works.  The javadoc should be helpful here.
 
-Possible functionality to add:
-
+Possible functionality to work on during the interview:
 * As a user, I can search for tweets including some words
 * As a user, I can follow other users, so that I can be made aware of when they add new tweets.
 * As a user, I can see who is following me.
