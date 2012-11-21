@@ -1,5 +1,5 @@
 # Overview
-This github project contains java web application code for the purpose of conducting and on-site, pair programming interview.
+This github project contains java web application code for the purpose of conducting and on-site, pair programming [interview](wiki/Interview).
 
 The problem domain should be familiar to most: it's a microblogging application (Twitter).
 
@@ -27,5 +27,3 @@ The problem domain should be familiar to most: it's a microblogging application 
 * Run app:
 * * gradle jettyRunWar
 * * open web browser to http://localhost:8080/jglitter
-
-# [Interview](wiki/Interview)
