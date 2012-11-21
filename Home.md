@@ -12,6 +12,7 @@ The problem domain should be familiar to most: it's a microblogging application 
 * Spring REST client (for testing against the RESTful web services)
 * Gradle
 * Jetty
+* TestNG
 
 # Pre-requisites:
 * Java SE SDK
