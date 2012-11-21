@@ -1,8 +1,9 @@
+# Overview
 This github project contains java web application code for the purpose of conducting and on-site, pair programming interview.
 
 The problem domain should be familiar to most: it's a microblogging application (Twitter).
 
-The technologies include:
+# Technologies
 * RESTful web services (using Spring MVC)
 * Spring Transactions
 * Liquibase (for database migrations)
@@ -12,6 +13,19 @@ The technologies include:
 * Gradle
 * Jetty
 
-Out of the box, the application allows creation of users, creation of tweets, finding all tweets authored by a user, and deleting tweets and users.
+# Pre-requisites:
+* Java SE SDK
+* [Gradle](http://gradle.org/)
 
-[Interview](wiki/Interview)
+# Learning more
+* fetch the code from github
+* Source documentation:
+* * gradle javadoc
+* * open build/docs/javadoc/index.html
+* Run tests:
+* * gradle clean test
+* Run app:
+* * gradle jettyRunWar
+* * open web browser to http://localhost:8080/jglitter
+
+# [Interview](wiki/Interview)
