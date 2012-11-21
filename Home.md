@@ -18,12 +18,16 @@ The problem domain should be familiar to most: it's a microblogging application 
 * [Gradle](http://gradle.org/)
 
 # Learning more
-* fetch the code from github
-* Source documentation:
-* * gradle javadoc
-* * open build/docs/javadoc/index.html
-* Run tests:
-* * gradle clean test
-* Run app:
-* * gradle jettyRunWar
-* * open web browser to http://localhost:8080/jglitter
+
+Fetch the code from github
+
+Source documentation:
+* `gradle javadoc`
+* open build/docs/javadoc/index.html
+
+Run tests:
+* `gradle clean test`
+
+Run app:
+* `gradle jettyRunWar`
+* open web browser to http://localhost:8080/jglitter
