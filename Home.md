@@ -31,4 +31,4 @@ Run tests:
 
 Run app:
 * `gradle jettyRunWar`
-* open web browser to http://localhost:8080/jglitter
+* open web browser to http://localhost:8080/javainterview/
