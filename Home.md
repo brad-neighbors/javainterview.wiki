@@ -1,5 +1,5 @@
 # Overview
-This github project contains java web application code for the purpose of conducting and on-site, pair programming [interview](wiki/Interview).
+This github project contains java web application code for the purpose of conducting and on-site, pair programming [interview](wiki/The-interview).
 
 The problem domain should be familiar to most: it's a microblogging application (Twitter).
 
