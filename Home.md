@@ -30,5 +30,5 @@ Run tests:
 * `gradle clean test`
 
 Run app:
-* `gradle jettyRunWar`
+* `gradle jettyRun`
 * open web browser to http://localhost:8080/javainterview/
