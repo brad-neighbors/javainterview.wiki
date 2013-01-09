@@ -10,6 +10,7 @@ If bringing her own laptop, the candidate will need:
 The interviewer will briefly discuss which functionality will be attempted for the interview, as well as a brief overview of the technologies and how the current application works.  The javadoc should be helpful here.
 
 Possible functionality to work on during the interview:
+* As a user, I can only add tweets of 140 characters or less
 * As a user, I can search for tweets including some words
 * As a user, I can follow other users, so that I can be made aware of when they add new tweets.
 * As a user, I can see who is following me.
