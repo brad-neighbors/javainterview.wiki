@@ -5,9 +5,8 @@ The candidate will either bring her own laptop with her preferred IDE, or be pro
 If bringing her own laptop, the candidate will need:
 * Java SE SDK installed
 * An IDE with the github project set up
-* [Gradle](http://gradle.org/) installed
 
-The interviewer will briefly discuss which functionality will be attempted for the interview, as well as a brief overview of the technologies and how the current application works.  The javadoc should be helpful here.
+The interviewer will briefly discuss which functionality will be attempted for the interview, as well as a brief overview of the technologies and how the current application works.  The javadoc should be helpful here.  (Run `./gradlew javadoc`)
 
 Possible functionality to work on during the interview:
 * As a user, I can only add tweets of 140 characters or less
