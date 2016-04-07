@@ -27,8 +27,8 @@ Source documentation:
 * open build/docs/javadoc/index.html
 
 Run tests:
-* `gradle clean test`
+* `./gradlew clean test`
 
 Run app:
-* `gradle jettyRun`
+* `./gradlew jettyRun`
 * open web browser to http://localhost:8080/javainterview/
