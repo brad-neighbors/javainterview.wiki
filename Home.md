@@ -4,6 +4,7 @@ This github project contains java web application code for the purpose of conduc
 The problem domain should be familiar to most: it's a microblogging application (Twitter).
 
 # Technologies
+* Java
 * RESTful web services (using Spring MVC)
 * Spring Transactions
 * Liquibase (for database migrations)
@@ -15,15 +16,14 @@ The problem domain should be familiar to most: it's a microblogging application 
 * TestNG
 
 # Pre-requisites:
-* Java SE SDK
-* [Gradle](http://gradle.org/)
+* Java SE SDK (6 or higher)
 
 # Learning more
 
 Fetch the code from github
 
 Source documentation:
-* `gradle javadoc`
+* `./gradlew javadoc`
 * open build/docs/javadoc/index.html
 
 Run tests:
