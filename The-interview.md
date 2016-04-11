@@ -10,9 +10,10 @@ The interviewer will briefly discuss which functionality will be attempted for t
 
 Possible functionality to work on during the interview:
 * As a user, I can only add tweets of 140 characters or less
-* As a user, I can search for tweets including some words
+* As a user, I can search for tweets by keyword
 * As a user, I can follow other users, so that I can be made aware of when they add new tweets.
 * As a user, I can see who is following me.
 * As a user, I can see who I am following.
 * As a user, I can stop following a user.
 * As a user, I can see all the tweets authored by all the users I'm following.
+* Better API organization / RESTful resource design
