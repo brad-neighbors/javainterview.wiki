@@ -5,14 +5,14 @@ The problem domain should be familiar to most: it's a microblogging application 
 
 # Technologies
 * Java
-* RESTful web services (using Spring MVC)
+* RESTful web services (using JaxRS/Jersey)
 * Spring Transactions
 * Liquibase (for database migrations)
 * H2 Database
-* JPA (annotations and entity manager) for persistence.
-* Spring REST client (for testing against the RESTful web services)
+* SpringData/JPA for persistence.
+* Jersey REST client (for testing against the RESTful web services)
 * Gradle
-* Jetty
+* Tomcat
 * TestNG
 
 # Pre-requisites:
@@ -30,5 +30,5 @@ Run tests:
 * `./gradlew clean test`
 
 Run app:
-* `./gradlew jettyRun`
-* open web browser to http://localhost:8080/javainterview/
+* `./gradlew bootRun`
+* open web browser to http://localhost:8080/api/user
