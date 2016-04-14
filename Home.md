@@ -31,4 +31,4 @@ Run tests:
 
 Run app:
 * `./gradlew bootRun`
-* open web browser to http://localhost:8080/api/user
+* open web browser to http://localhost:8080/api/users
