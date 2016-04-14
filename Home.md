@@ -6,7 +6,7 @@ The problem domain should be familiar to most: it's a microblogging application 
 # Technologies
 * Java
 * RESTful web services (using JaxRS/Jersey)
-* Spring Transactions
+* Spring Boot
 * Liquibase (for database migrations)
 * H2 Database
 * SpringData/JPA for persistence.
@@ -16,7 +16,7 @@ The problem domain should be familiar to most: it's a microblogging application 
 * TestNG
 
 # Pre-requisites:
-* Java SE SDK (6 or higher)
+* Java SE SDK (8 or higher)
 
 # Learning more
 
