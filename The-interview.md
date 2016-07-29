@@ -3,7 +3,7 @@ The interview will be approximately one hour of pure development time, so think 
 The candidate will either bring her own laptop with her preferred IDE, or be provided with a workstation on site.
 
 If bringing her own laptop, the candidate will need:
-* Java SE SDK installed (6 or higher)
+* Java SE SDK installed (8 or higher)
 * An IDE with the github project set up
 
 The interviewer will briefly discuss which functionality will be attempted for the interview, as well as a brief overview of the technologies and how the current application works.  The javadoc should be helpful here.  (Run `./gradlew javadoc`)
